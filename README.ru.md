@@ -24,7 +24,7 @@
 
 ## Что нужно
 
-- [Python](https://www.python.org/downloads/) 3.9 или новее
+- [Python](https://www.python.org/downloads/) 3.10 или новее
 - [ffmpeg](https://ffmpeg.org/download.html) в PATH (Windows: `winget install ffmpeg`)
 
 ## Быстрый старт (Windows)

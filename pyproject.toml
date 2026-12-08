@@ -7,7 +7,7 @@ name = "obs-phone-sync"
 dynamic = ["version"]
 description = "Sync video filmed on a phone with sound recorded in OBS - offset found automatically by sound"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = ["numpy>=1.21"]
 keywords = ["obs", "video", "audio", "sync", "ffmpeg", "iphone", "cross-correlation"]

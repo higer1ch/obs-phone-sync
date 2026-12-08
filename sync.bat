@@ -13,7 +13,7 @@ if not exist "%PY%" (
     where py >nul 2>nul && (py -3 -m venv "%ROOT%.venv") || (python -m venv "%ROOT%.venv")
     if not exist "%PY%" (
         echo.
-        echo Python 3.9+ is needed. Get it from https://www.python.org/downloads/
+        echo Python 3.10+ is needed. Get it from https://www.python.org/downloads/
         echo and tick "Add python.exe to PATH" during installation.
         goto :end
     )

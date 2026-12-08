@@ -25,7 +25,7 @@ so nothing is re-encoded and it takes seconds.
 
 ## Requirements
 
-- [Python](https://www.python.org/downloads/) 3.9 or newer
+- [Python](https://www.python.org/downloads/) 3.10 or newer
 - [ffmpeg](https://ffmpeg.org/download.html) in PATH
   (Windows: `winget install ffmpeg`, macOS: `brew install ffmpeg`)
 
